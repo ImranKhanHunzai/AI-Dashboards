@@ -1,0 +1,8 @@
+{
+  "name": " Seoul Bike Analytics using Google Studio",
+  "description": "Interactive analytics dashboard tracking Seoul bicycle rental performance, real-time KPIs, hourly demand patterns, and weather impact across 8,760 hourly records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
